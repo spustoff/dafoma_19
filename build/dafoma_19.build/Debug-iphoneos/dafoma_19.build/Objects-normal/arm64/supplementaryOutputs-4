@@ -1,0 +1,18 @@
+"/Users/slava/Desktop/dafoma_19/dafoma_19/Views/Onboarding/WelcomeView.swift":
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/WelcomeView.swiftconstvalues"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/WelcomeView.dia"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/WelcomeView.swiftdeps"
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/WelcomeView.d"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/WelcomeView.o"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/Views/Shared/UIComponents.swift":
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/UIComponents.swiftdeps"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/UIComponents.swiftconstvalues"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/UIComponents.dia"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/UIComponents.o"
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/UIComponents.d"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/Views/ActivitiesFeedView.swift":
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ActivitiesFeedView.dia"
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ActivitiesFeedView.d"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ActivitiesFeedView.swiftconstvalues"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ActivitiesFeedView.o"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ActivitiesFeedView.swiftdeps"

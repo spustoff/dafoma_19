@@ -114,10 +114,10 @@ struct CreateActivityView: View {
                     }
                     
                     // Date & Time
-                    SectionCard(title: "Дата и время") {
+                    SectionCard(title: "Date & Time") {
                         VStack(spacing: 16) {
                             VStack(alignment: .leading, spacing: 8) {
-                                Text("Дата и время")
+                                Text("Date & Time")
                                     .font(.system(size: 14, weight: .semibold))
                                     .foregroundColor(.textSecondary)
                                 
@@ -127,7 +127,7 @@ struct CreateActivityView: View {
                             }
                             
                             VStack(alignment: .leading, spacing: 8) {
-                                Text("Продолжительность (минуты)")
+                                Text("Duration (minutes)")
                                     .font(.system(size: 14, weight: .semibold))
                                     .foregroundColor(.gray)
                                 TextField("180", text: $duration)
@@ -138,10 +138,10 @@ struct CreateActivityView: View {
                     }
                     
                     // Details
-                    SectionCard(title: "Детали") {
+                    SectionCard(title: "Details") {
                         VStack(spacing: 16) {
                             VStack(alignment: .leading, spacing: 8) {
-                                Text("Стоимость участия (₽)")
+                                Text("Participation Cost (₽)")
                                     .font(.system(size: 14, weight: .semibold))
                                     .foregroundColor(.gray)
                                 TextField("1500", text: $cost)
@@ -150,7 +150,7 @@ struct CreateActivityView: View {
                             }
                             
                             VStack(alignment: .leading, spacing: 8) {
-                                Text("Максимум участников")
+                                Text("Maximum Participants")
                                     .font(.system(size: 14, weight: .semibold))
                                     .foregroundColor(.gray)
                                 TextField("8", text: $maxParticipants)
@@ -159,7 +159,7 @@ struct CreateActivityView: View {
                             }
                             
                             VStack(alignment: .leading, spacing: 8) {
-                                Text("Место встречи")
+                                Text("Meeting Point")
                                     .font(.system(size: 14, weight: .semibold))
                                     .foregroundColor(.gray)
                                 TextField("Автовокзал, 08:00", text: $meetingPoint)
@@ -167,7 +167,7 @@ struct CreateActivityView: View {
                             }
                             
                             VStack(alignment: .leading, spacing: 8) {
-                                Text("Необходимое снаряжение")
+                                Text("Required Equipment")
                                     .font(.system(size: 14, weight: .semibold))
                                     .foregroundColor(.gray)
                                 TextEditor(text: $equipment)
@@ -179,7 +179,7 @@ struct CreateActivityView: View {
                             }
                             
                             VStack(alignment: .leading, spacing: 8) {
-                                Text("Требования к участникам")
+                                Text("Participant Requirements")
                                     .font(.system(size: 14, weight: .semibold))
                                     .foregroundColor(.gray)
                                 TextEditor(text: $requirements)
@@ -193,15 +193,15 @@ struct CreateActivityView: View {
                     }
                     
                     // Privacy Settings
-                    SectionCard(title: "Настройки") {
+                    SectionCard(title: "Settings") {
                         VStack(spacing: 16) {
                             HStack {
                                 VStack(alignment: .leading, spacing: 4) {
-                                    Text("Публичная активность")
+                                    Text("Public Activity")
                                         .font(.system(size: 16, weight: .medium))
                                         .foregroundColor(.textPrimary)
                                     
-                                    Text("Другие пользователи смогут найти и присоединиться")
+                                    Text("Other users will be able to find and join")
                                         .font(.system(size: 14))
                                         .foregroundColor(.textSecondary)
                                 }
@@ -257,18 +257,18 @@ struct CreateActivityView: View {
     
     private func createActivity() {
         guard isValidActivity else {
-            alertMessage = "Пожалуйста, заполните все обязательные поля"
+            alertMessage = "Please fill in all required fields"
             showingAlert = true
             return
         }
         
         guard let durationInt = Int(duration), durationInt > 0 else {
-            alertMessage = "Введите корректную продолжительность"
+            alertMessage = "Please enter a valid duration"
             showingAlert = true
             return
         }
         
-        // Создаем новую активность
+        // Create new activity
         let newActivity = Activity(
             title: title.trimmingCharacters(in: .whitespacesAndNewlines),
             description: description.trimmingCharacters(in: .whitespacesAndNewlines),
@@ -285,10 +285,10 @@ struct CreateActivityView: View {
             isPublic: isPublic
         )
         
-        // Добавляем активность через ViewModel
+        // Add activity via ViewModel
         activityViewModel.addActivity(newActivity)
         
-        // Закрываем экран
+        // Close screen
         presentationMode.wrappedValue.dismiss()
     }
 }

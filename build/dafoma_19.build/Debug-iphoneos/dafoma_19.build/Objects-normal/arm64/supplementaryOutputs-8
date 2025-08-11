@@ -1,0 +1,18 @@
+"/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/DerivedSources/GeneratedAssetSymbols.swift":
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/GeneratedAssetSymbols.d"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/GeneratedAssetSymbols.dia"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/dafoma_19App.swift":
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/dafoma_19App.swiftconstvalues"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/dafoma_19App.swiftdeps"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/dafoma_19App.o"
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/dafoma_19App.d"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/dafoma_19App.dia"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/ContentView.swift":
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ContentView.d"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ContentView.swiftconstvalues"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ContentView.swiftdeps"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ContentView.dia"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ContentView.o"

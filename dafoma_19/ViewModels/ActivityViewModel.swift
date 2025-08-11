@@ -72,7 +72,10 @@ class ActivityViewModel: ObservableObject {
     }
     
     var nearbyActivities: [Activity] {
-        guard let userLocation = userLocation else { return [] }
+        guard let userLocation = userLocation else { 
+            // Return sample activities when location is not available
+            return Array(filteredActivities.prefix(5))
+        }
         
         return filteredActivities.filter { activity in
             guard let activityCoordinate = activity.coordinates else { return false }

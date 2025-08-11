@@ -1,0 +1,18 @@
+"/Users/slava/Desktop/dafoma_19/dafoma_19/Views/LocationPermissionView.swift":
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/LocationPermissionView.swiftdeps"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/LocationPermissionView.o"
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/LocationPermissionView.d"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/LocationPermissionView.dia"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/LocationPermissionView.swiftconstvalues"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/Views/TripPlannerView.swift":
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/TripPlannerView.d"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/TripPlannerView.swiftconstvalues"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/TripPlannerView.swiftdeps"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/TripPlannerView.dia"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/TripPlannerView.o"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/Views/SettingsView.swift":
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/SettingsView.swiftconstvalues"
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/SettingsView.d"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/SettingsView.dia"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/SettingsView.o"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/SettingsView.swiftdeps"

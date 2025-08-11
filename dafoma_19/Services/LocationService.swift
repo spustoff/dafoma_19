@@ -13,6 +13,7 @@ class LocationService: NSObject, ObservableObject {
     @Published var location: CLLocationCoordinate2D?
     @Published var authorizationStatus: CLAuthorizationStatus = .notDetermined
     @Published var errorMessage: String?
+    @Published var hasRequestedPermission: Bool = false
     
     private let locationManager = CLLocationManager()
     private var cancellables = Set<AnyCancellable>()
@@ -29,6 +30,7 @@ class LocationService: NSObject, ObservableObject {
     }
     
     func requestLocationPermission() {
+        hasRequestedPermission = true
         switch authorizationStatus {
         case .notDetermined:
             locationManager.requestWhenInUseAuthorization()
@@ -40,6 +42,14 @@ class LocationService: NSObject, ObservableObject {
         @unknown default:
             break
         }
+    }
+    
+    var canRequestPermission: Bool {
+        return !hasRequestedPermission && authorizationStatus == .notDetermined
+    }
+    
+    var shouldShowLocationPrompt: Bool {
+        return !hasRequestedPermission && authorizationStatus == .notDetermined
     }
     
     func startLocationUpdates() {
@@ -136,6 +146,21 @@ class LocationService: NSObject, ObservableObject {
     // MARK: - Error Handling
     func clearError() {
         errorMessage = nil
+    }
+    
+    // MARK: - Fallback Methods for No Location Access
+    func getMockNearbyActivities() -> [Activity] {
+        // Return sample activities when location is not available
+        return Activity.sampleActivities
+    }
+    
+    func useManualLocation(_ coordinate: CLLocationCoordinate2D) {
+        location = coordinate
+        clearError()
+    }
+    
+    var hasLocationPermission: Bool {
+        return authorizationStatus == .authorizedWhenInUse || authorizationStatus == .authorizedAlways
     }
 }
 

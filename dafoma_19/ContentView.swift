@@ -9,6 +9,8 @@ import SwiftUI
 
 struct ContentView: View {
     @State private var selectedTab = 0
+    @StateObject private var locationService = LocationService()
+    @State private var showLocationPermission = false
     
     var body: some View {
         TabView(selection: $selectedTab) {
@@ -48,8 +50,22 @@ struct ContentView: View {
                 .tag(4)
         }
         .accentColor(.tigerRed)
+        .environmentObject(locationService)
         .onAppear {
             setupTabBarAppearance()
+            
+            // Check if we should show location permission prompt
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+                if locationService.shouldShowLocationPrompt {
+                    showLocationPermission = true
+                }
+            }
+        }
+        .sheet(isPresented: $showLocationPermission) {
+            LocationPermissionView(
+                locationService: locationService,
+                isPresented: $showLocationPermission
+            )
         }
     }
     

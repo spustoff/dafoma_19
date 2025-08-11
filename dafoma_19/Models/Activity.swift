@@ -63,10 +63,10 @@ enum DifficultyLevel: String, CaseIterable {
     
     var displayName: String {
         switch self {
-        case .easy: return "Легко"
-        case .moderate: return "Умеренно"
-        case .hard: return "Сложно"
-        case .extreme: return "Экстрим"
+        case .easy: return "Easy"
+        case .moderate: return "Moderate"
+        case .hard: return "Hard"
+        case .extreme: return "Extreme"
         }
     }
 }
@@ -135,11 +135,11 @@ struct Activity: Identifiable {
         self.maxParticipants = maxParticipants
         self.cost = cost
         self.notes = """
-        Место встречи: \(meetingPoint)
+        Meeting Point: \(meetingPoint)
         
-        Необходимое снаряжение: \(equipment)
+        Required Equipment: \(equipment)
         
-        Требования: \(requirements)
+        Requirements: \(requirements)
         """
         self.equipmentNeeded = equipment.components(separatedBy: ",").map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }.filter { !$0.isEmpty }
     }

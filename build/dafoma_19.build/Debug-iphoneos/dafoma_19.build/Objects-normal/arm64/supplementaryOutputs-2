@@ -1,0 +1,24 @@
+"/Users/slava/Desktop/dafoma_19/dafoma_19/Services/LocationService.swift":
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/LocationService.d"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/LocationService.o"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/LocationService.swiftconstvalues"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/LocationService.swiftdeps"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/LocationService.dia"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/Services/ThemeManager.swift":
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ThemeManager.d"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ThemeManager.swiftconstvalues"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ThemeManager.swiftdeps"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ThemeManager.o"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ThemeManager.dia"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/Resources/Strings.swift":
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/Strings.swiftdeps"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/Strings.o"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/Strings.swiftconstvalues"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/Strings.dia"
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/Strings.d"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/Services/DataFetchService.swift":
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/DataFetchService.d"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/DataFetchService.swiftconstvalues"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/DataFetchService.o"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/DataFetchService.swiftdeps"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/DataFetchService.dia"

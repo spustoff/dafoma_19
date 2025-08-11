@@ -1,0 +1,24 @@
+"/Users/slava/Desktop/dafoma_19/dafoma_19/ViewModels/TripViewModel.swift":
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/TripViewModel.dia"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/TripViewModel.swiftconstvalues"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/TripViewModel.o"
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/TripViewModel.d"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/TripViewModel.swiftdeps"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/ViewModels/UserViewModel.swift":
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/UserViewModel.dia"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/UserViewModel.o"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/UserViewModel.swiftconstvalues"
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/UserViewModel.d"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/UserViewModel.swiftdeps"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/Views/Onboarding/FeatureOverviewView.swift":
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/FeatureOverviewView.d"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/FeatureOverviewView.swiftconstvalues"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/FeatureOverviewView.o"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/FeatureOverviewView.swiftdeps"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/FeatureOverviewView.dia"
+"/Users/slava/Desktop/dafoma_19/dafoma_19/ViewModels/ActivityViewModel.swift":
+  dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ActivityViewModel.d"
+  swift-dependencies: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ActivityViewModel.swiftdeps"
+  const-values: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ActivityViewModel.swiftconstvalues"
+  diagnostics: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ActivityViewModel.dia"
+  object: "/Users/slava/Desktop/dafoma_19/build/dafoma_19.build/Debug-iphoneos/dafoma_19.build/Objects-normal/arm64/ActivityViewModel.o"

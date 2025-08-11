@@ -9,11 +9,11 @@ import SwiftUI
 
 struct SettingsView: View {
     @Environment(\.presentationMode) var presentationMode
+    @EnvironmentObject var themeManager: ThemeManager
     @ObservedObject var userViewModel: UserViewModel
     
     @State private var notificationsEnabled = true
     @State private var locationEnabled = true
-    @State private var darkModeEnabled = false
     @State private var pushNotifications = true
     @State private var emailNotifications = true
     @State private var activityUpdates = true
@@ -107,7 +107,7 @@ struct SettingsView: View {
                                 icon: "moon.fill",
                                 title: "Dark Mode",
                                 subtitle: "Use dark appearance",
-                                isOn: $darkModeEnabled,
+                                isOn: $themeManager.isDarkMode,
                                 color: .textSecondary
                             )
                             
@@ -290,4 +290,5 @@ struct SettingsActionRow: View {
 
 #Preview {
     SettingsView(userViewModel: UserViewModel())
+        .environmentObject(ThemeManager())
 }
